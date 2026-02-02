@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Months Anniversary - Our Love Story</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- YouTube IFrame API -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+</head>
+<body>
+    <!-- Header dengan pesan anniversary -->
+    <header class="anniversary-header">
+        <div class="header-content">
+            <h1>Happy 5 Months Anniversary!</h1>
+            <div class="social-stats">
+                <div class="stat">
+                    <span class="number">54,2 rb</span>
+                    <span class="label">Memories</span>
+                </div>
+                <div class="stat">
+                    <span class="number">144</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="stat">
+                    <span class="number">19,6 rb</span>
+                    <span class="label">Smiles</span>
+                </div>
+                <div class="stat">
+                    <span class="number">2.098</span>
+                    <span class="label">Heartbeats</span>
+                </div>
+            </div>
+            <div class="post-meta">
+                <span class="date">2025-05-04</span>
+                <div class="hashtags">
+                    <span class="hashtag">#anniversary</span>
+                    <span class="hashtag">#5months</span>
+                    <span class="hashtag">#taylor</span>
+                </div>
+                <div class="song">
+                    <i class="fas fa-music"></i>
+                    <span>Love Story - Taylor Swift</span>
+                </div>
+            </div>
+        </div>
+        <div class="floating-hearts">
+            <div class="heart">❤️</div>
+            <div class="heart">💖</div>
+            <div class="heart">💗</div>
+            <div class="heart">💕</div>
+            <div class="heart">💓</div>
+        </div>
+    </header>
+
+    <!-- YouTube Music Player -->
+    <div class="music-player" id="musicPlayer">
+        <div class="player-container">
+            <button class="player-btn" id="prevBtnPlayer" title="Previous">
+                <i class="fas fa-step-backward"></i>
+            </button>
+            
+            <button class="player-btn main-btn" id="playPauseBtn" title="Play/Pause">
+                <i class="fas fa-play"></i>
+            </button>
+            
+            <button class="player-btn" id="nextBtnPlayer" title="Next">
+                <i class="fas fa-step-forward"></i>
+            </button>
+            
+            <div class="player-info">
+                <div class="song-title" id="songTitle">Loading music...</div>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <div class="time-info">
+                    <span id="currentTime">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+            </div>
+            
+            <div class="volume-control">
+                <button class="volume-btn" id="volumeBtn" title="Mute">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <input type="range" id="volumeSlider" min="0" max="100" value="70" title="Volume">
+            </div>
+            
+            <button class="player-btn playlist-btn" id="playlistToggle" title="Playlist">
+                <i class="fas fa-list"></i>
+            </button>
+        </div>
+        
+        <!-- Playlist Dropdown -->
+        <div class="playlist-dropdown" id="playlistDropdown">
+            <div class="playlist-header">
+                <h3><i class="fas fa-music"></i> Our Love Playlist</h3>
+                <button class="close-playlist" id="closePlaylist" title="Close">&times;</button>
+            </div>
+            <ul class="playlist-songs" id="playlistSongs">
+                <!-- Songs will be loaded here -->
+            </ul>
+        </div>
+        
+        <!-- Hidden YouTube Player -->
+        <div id="youtubePlayer"></div>
+    </div>
+
+    <!-- Bagian Pesan Cinta -->
+    <section class="love-message">
+        <div class="message-container">
+            <div class="pinky-text">
+                <span class="pinky-label">Pinky</span>
+                <h2>I love you, I miss you.</h2>
+                <p>Setiap hari bersamamu adalah halaman baru dalam cerita indah kita. 5 bulan telah berlalu, namun rasanya seperti baru kemarin kita memulai perjalanan ini bersama.</p>
+                <div class="love-quote">
+                    <i class="fas fa-quote-left"></i>
+                    <p>Dalam 5 bulan ini, kau telah mengisi setiap ruang kosong di hatiku dengan cinta dan tawa. Aku bersyukur memiliki seseorang sepertimu.</p>
+                    <i class="fas fa-quote-right"></i>
+                </div>
+            </div>
+            <div class="heart-beat">
+                <div class="heart-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="beat-text">
+                    <span>Our Heartbeat Since Day 1</span>
+                    <div class="beat-animation"></div>
+                </div>
+                <div class="months-counter">
+                    <div class="month">
+                        <span class="month-number">5</span>
+                        <span class="month-label">Months</span>
+                    </div>
+                    <div class="days">
+                        <span class="days-number">123</span>
+                        <span class="days-label">Days</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Puzzle Section -->
+    <section class="puzzle-section">
+        <div class="puzzle-container">
+            <h2><i class="fas fa-puzzle-piece"></i> Solve Our Love Puzzle!</h2>
+            <p class="puzzle-subtitle">Temukan pesan rahasia dengan menyusun potongan kenangan kita</p>
+            
+            <div class="puzzle-game">
+                <div class="puzzle-instruction">
+                    <p><i class="fas fa-hand-point-up"></i> Drag huruf-huruf ke kotak di bawah!</p>
+                </div>
+                <div class="puzzle-pieces">
+                    <div class="puzzle-piece" data-piece="1">Y</div>
+                    <div class="puzzle-piece" data-piece="2">O</div>
+                    <div class="puzzle-piece" data-piece="3">U</div>
+                    <div class="puzzle-piece" data-piece="4">&</div>
+                    <div class="puzzle-piece" data-piece="5">M</div>
+                    <div class="puzzle-piece" data-piece="6">E</div>
+                </div>
+                <div class="puzzle-slot">
+                    <div class="slot" data-slot="1"></div>
+                    <div class="slot" data-slot="2"></div>
+                    <div class="slot" data-slot="3"></div>
+                    <div class="slot" data-slot="4"></div>
+                    <div class="slot" data-slot="5"></div>
+                    <div class="slot" data-slot="6"></div>
+                </div>
+                <div class="puzzle-actions">
+                    <button class="puzzle-btn" id="checkPuzzle">
+                        <i class="fas fa-check-circle"></i> Check Answer
+                    </button>
+                    <button class="puzzle-btn reset-btn" id="resetPuzzle">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+                <p class="puzzle-hint">
+                    <i class="fas fa-lightbulb"></i> Hint: Susunlah menjadi kata pertama yang kuucapkan padamu
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Foto Modern -->
+    <section class="photo-gallery">
+        <div class="gallery-header">
+            <h2><i class="fas fa-images"></i> Our Beautiful Memories</h2>
+            <p class="gallery-subtitle">5 bulan penuh cerita, tawa, dan kebahagiaan</p>
+        </div>
+        
+        <div class="gallery-container">
+            <div class="gallery-grid">
+                <!-- Foto akan dimuat via JavaScript -->
+            </div>
+            
+            <div class="gallery-controls">
+                <button class="gallery-btn" id="prevBtn" title="Previous">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="gallery-indicator">
+                    <span id="currentPhoto">1</span> / <span id="totalPhotos">5</span>
+                </div>
+                <button class="gallery-btn" id="nextBtn" title="Next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="viewer-modal" id="photoViewer">
+                <div class="modal-content">
+                    <span class="close-modal" title="Close">&times;</span>
+                    <div class="modal-image-container">
+                        <img id="viewerImage" src="" alt="Photo Viewer">
+                        <button class="modal-nav prev-modal" id="prevModal">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="modal-nav next-modal" id="nextModal">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <div class="photo-caption">
+                        <h3 id="photoTitle">Memory</h3>
+                        <p id="photoDate">Date</p>
+                        <p id="photoDesc" class="photo-description"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottle Messages -->
+    <section class="bottle-section">
+        <div class="bottle-container">
+            <h2><i class="fas fa-wine-bottle"></i> Message in a Bottle</h2>
+            <p class="bottle-subtitle">If you're ever stuck, you never need worry again.</p>
+            
+            <div class="bottles">
+                <div class="bottle" data-type="happy">
+                    <div class="bottle-shape">
+                        <div class="bottle-neck"></div>
+                        <div class="bottle-body">
+                            <i class="fas fa-smile-beam"></i>
+                        </div>
+                    </div>
+                    <h3>A bottle holding happy</h3>
+                    <p>Klik untuk membuka pesan bahagia</p>
+                    <div class="bottle-sparkle">✨</div>
+                </div>
+                
+                <div class="bottle" data-type="sad">
+                    <div class="bottle-shape">
+                        <div class="bottle-neck"></div>
+                        <div class="bottle-body">
+                            <i class="fas fa-cloud-sun"></i>
+                        </div>
+                    </div>
+                    <h3>A bottle holding sad or down</h3>
+                    <p>Klik untuk membuka pesan penyemangat</p>
+                    <div class="bottle-sparkle">🌟</div>
+                </div>
+                
+                <div class="bottle" data-type="love">
+                    <div class="bottle-shape">
+                        <div class="bottle-neck"></div>
+                        <div class="bottle-body red-bottle">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                    <h3>A small red bottle containing</h3>
+                    <p>Klik untuk membuka pesan cinta</p>
+                    <div class="bottle-sparkle">💖</div>
+                </div>
+            </div>
+            
+            <div class="message-popup" id="bottleMessage">
+                <div class="popup-content">
+                    <button class="close-popup-btn" id="closeMessage">&times;</button>
+                    <div class="message-icon" id="messageIcon">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <h3 id="messageTitle">Message</h3>
+                    <p id="messageContent">Loading message...</p>
+                    <div class="message-footer">
+                        <p class="message-signature">With love,</p>
+                        <p class="message-from">Your Person</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="quote-container">
+            <div class="quote-text">
+                <div class="quote-line">YOU ARE</div>
+                <div class="quote-main">THE BEST THING</div>
+                <div class="quote-line">THAT'S EVER BEEN MINE</div>
+            </div>
+            <div class="quote-notes">
+                <p class="quote-message">
+                    <i class="fas fa-heart quote-heart"></i>
+                    Setiap detik bersamamu adalah anugerah terindah dalam hidupku. 
+                    Dalam 5 bulan ini, kau telah menunjukkan bahwa cinta sejati itu nyata. 
+                    Terima kasih telah menjadi bagian terbaik dari cerita hidupku.
+                    <i class="fas fa-heart quote-heart"></i>
+                </p>
+                <div class="signature">
+                    <p>With all my love,</p>
+                    <p class="sign">Your Person</p>
+                    <p class="date-sign">February 2, 2026</p>
+                </div>
+            </div>
+        </div>
+        <div class="floating-notes">
+            <div class="note">💌</div>
+            <div class="note">📝</div>
+            <div class="note">🎵</div>
+            <div class="note">✨</div>
+            <div class="note">🌟</div>
+        </div>
+    </section>
+
+    <!-- Comment Section -->
+    <section class="comment-section">
+        <div class="comment-container">
+            <h2><i class="fas fa-comments"></i> Tambahkan komentar...</h2>
+            <p class="comment-instruction">Tuliskan kenangan indah kita di sini</p>
+            
+            <div class="comment-box">
+                <div class="comment-header">
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="user-info">
+                        <span class="username">You & Me</span>
+                        <span class="user-status">Sharing memories since 2025</span>
+                    </div>
+                </div>
+                <textarea placeholder="Apa kenangan favoritmu selama 5 bulan ini? 💭..." id="commentInput"></textarea>
+                <div class="comment-actions">
+                    <div class="char-count">
+                        <span id="charCount">0</span>/500 karakter
+                    </div>
+                    <button class="submit-btn" id="submitComment">
+                        <i class="fas fa-paper-plane"></i> Kirim Kenangan
+                    </button>
+                </div>
+            </div>
+            
+            <div class="comments-list" id="commentsList">
+                <!-- Comments will be added here -->
+            </div>
+            
+            <div class="comment-stats">
+                <div class="stat-item">
+                    <i class="fas fa-heart"></i>
+                    <span id="totalComments">0</span> Kenangan
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <span id="latestComment">Belum ada</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section" id="countdownSection">
+        <div class="countdown-container">
+            <h2><i class="fas fa-hourglass-half"></i> Menuju 6 Bulan Bersama</h2>
+            <p class="countdown-subtitle">Hitungan mundur menuju bulan berikutnya</p>
+            
+            <div class="countdown-timer">
+                <div class="time-unit">
+                    <span class="number" id="countdownDays">00</span>
+                    <span class="label">Hari</span>
+                </div>
+                <div class="time-unit">
+                    <span class="number" id="countdownHours">00</span>
+                    <span class="label">Jam</span>
+                </div>
+                <div class="time-unit">
+                    <span class="number" id="countdownMinutes">00</span>
+                    <span class="label">Menit</span>
+                </div>
+                <div class="time-unit">
+                    <span class="number" id="countdownSeconds">00</span>
+                    <span class="label">Detik</span>
+                </div>
+            </div>
+            
+            <div class="countdown-message">
+                <p>Setiap detik bersama adalah berharga. Aku tidak sabar menciptakan lebih banyak kenangan indah bersamamu.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="anniversary-footer">
+        <div class="footer-content">
+            <div class="footer-heart">
+                <i class="fas fa-heart"></i>
+            </div>
+            <h3 class="footer-title">Celebrating 5 Months of Love</h3>
+            <p class="footer-message">Laughter, Joy, and Beautiful Memories</p>
+            
+            <div class="footer-date">
+                <i class="fas fa-calendar-heart"></i>
+                <span>September 2, 2025 - February 2, 2026</span>
+            </div>
+            
+            <div class="footer-icons">
+                <div class="icon-circle">
+                    <i class="fas fa-camera"></i>
+                </div>
+                <div class="icon-circle">
+                    <i class="fas fa-music"></i>
+                </div>
+                <div class="icon-circle">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="icon-circle">
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="icon-circle">
+                    <i class="fas fa-moon"></i>
+                </div>
+            </div>
+            
+            <div class="footer-love">
+                <p>Made with <i class="fas fa-heart pulse"></i> for the most special person</p>
+            </div>
+            
+            <div class="footer-note">
+                <p>This website will forever remember our 5 months anniversary</p>
+                <p class="footer-update">Last updated: May 4, 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
